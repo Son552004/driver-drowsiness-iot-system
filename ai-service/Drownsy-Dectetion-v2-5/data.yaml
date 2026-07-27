@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 2
+names: ['Buon_Ngu', 'Tinh_Tao']
+
+roboflow:
+  workspace: drowsiness-detection-uhhz5
+  project: drownsy-dectetion-v2
+  version: 5
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/drowsiness-detection-uhhz5/drownsy-dectetion-v2/dataset/5

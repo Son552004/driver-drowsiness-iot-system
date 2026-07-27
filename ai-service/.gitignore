@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local editor/system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Prediction outputs can be regenerated and may exceed GitHub limits.
+predict_runs/
+
+# Ultralytics cache files are machine-local.
+*.cache

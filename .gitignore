@@ -1,0 +1,25 @@
+# Environment and credentials
+**/.env
+**/.env.local
+**/.env.*.local
+esp32-firmware/include/secrets.h
+
+# Dependencies and build outputs
+**/node_modules/
+**/.pio/
+**/build/
+**/dist/
+**/Pods/
+**/.gradle/
+**/.cxx/
+
+# Python environments and caches
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+ai-service/predict_runs/
+
+# Editors and operating systems
+**/.idea/
+**/.DS_Store
+**/Thumbs.db
