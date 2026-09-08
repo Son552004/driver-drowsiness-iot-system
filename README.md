@@ -131,15 +131,6 @@ Repository giữ lại checkpoint và báo cáo huấn luyện để có thể �
 
 ![Training results](ai-service/drowsy_runs/exp1-2/results.png)
 
-## Nguồn mã đã hợp nhất
-
-Monorepo này hợp nhất bốn repository ban đầu tại thời điểm tạo portfolio:
-
-- [Son552004/AppIoT](https://github.com/Son552004/AppIoT) — mobile app
-- [Son552004/Server](https://github.com/Son552004/Server) — backend
-- [Son552004/ESP32](https://github.com/Son552004/ESP32) — firmware
-- [Son552004/AI](https://github.com/Son552004/AI) — AI training/inference
-
 ## Lưu ý
 
 Đây là prototype phục vụ học tập/nghiên cứu, không phải thiết bị y tế được chứng nhận. Không sử dụng kết quả của hệ thống làm cơ sở duy nhất cho quyết định liên quan đến sức khỏe hoặc an toàn.
